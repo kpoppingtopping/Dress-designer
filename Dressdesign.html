@@ -104,10 +104,38 @@ body {
   <b>Salwar</b><br>
   <input type="file" accept="image/*" onchange="applyPhoto(this,'salwar')">
   <div class="palette">
-    <span style="background:#ffffff" onclick="applyColor('salwar','#ffffff')"></span>
-    <span style="background:#f5f5dc" onclick="applyColor('salwar','#f5f5dc')"></span>
-    <span style="background:#e0e0e0" onclick="applyColor('salwar','#e0e0e0')"></span>
-  </div>
+    <div class="palette">
+
+<!-- COLOR PICKER (ANY COLOR) -->
+<input type="color" 
+  onchange="color('salwar',this.value)"
+  style="width:90%;height:40px;margin:8px 0;">
+
+<!-- MEGA PALETTE -->
+<span style="background:#ffffff" onclick="color('salwar','#ffffff')"></span>
+<span style="background:#000000" onclick="color('salwar','#000000')"></span>
+
+<span style="background:#f44336" onclick="color('salwar','#f44336')"></span>
+<span style="background:#e91e63" onclick="color('salwar','#e91e63')"></span>
+<span style="background:#9c27b0" onclick="color('salwar','#9c27b0')"></span>
+<span style="background:#673ab7" onclick="color('salwar,'#673ab7')"></span>
+<span style="background:#3f51b5" onclick="color('salwar','#3f51b5')"></span>
+<span style="background:#2196f3" onclick="color('salwar','#2196f3')"></span>
+<span style="background:#03a9f4" onclick="color('salwar','#03a9f4')"></span>
+<span style="background:#00bcd4" onclick="color('salwar','#00bcd4')"></span>
+<span style="background:#009688" onclick="color('salwar','#009688')"></span>
+<span style="background:#4caf50" onclick="color('salwar','#4caf50')"></span>
+<span style="background:#8bc34a" onclick="color('salwar','#8bc34a')"></span>
+<span style="background:#cddc39" onclick="color('salwar','#cddc39')"></span>
+<span style="background:#ffeb3b" onclick="color('salwar','#ffeb3b')"></span>
+<span style="background:#ffc107" onclick="color('salwar','#ffc107')"></span>
+<span style="background:#ff9800" onclick="color('salwar','#ff9800')"></span>
+<span style="background:#ff5722" onclick="color('salwar','#ff5722')"></span>
+<span style="background:#795548" onclick="color('salwar','#795548')"></span>
+<span style="background:#9e9e9e" onclick="color('salwar','#9e9e9e')"></span>
+<span style="background:#607d8b" onclick="color('salwar','#607d8b')"></span>
+
+</div>
 </div>
 
 <!-- HIJAB -->
