@@ -143,9 +143,36 @@ body {
   <b>Hijab</b><br>
   <input type="file" accept="image/*" onchange="applyPhoto(this,'hijab')">
   <div class="palette">
-    <span style="background:#f5e1da" onclick="applyColor('hijab','#f5e1da')"></span>
-    <span style="background:#d8cfc4" onclick="applyColor('hijab','#d8cfc4')"></span>
-    <span style="background:#c7b198" onclick="applyColor('hijab','#c7b198')"></span>
+
+<!-- COLOR PICKER (ANY COLOR) -->
+<input type="color" 
+  onchange="color('hijab',this.value)"
+  style="width:90%;height:40px;margin:8px 0;">
+
+<!-- MEGA PALETTE -->
+<span style="background:#ffffff" onclick="color('hijab','#ffffff')"></span>
+<span style="background:#000000" onclick="color('hijab','#000000')"></span>
+
+<span style="background:#f44336" onclick="color('hijab','#f44336')"></span>
+<span style="background:#e91e63" onclick="color('hijab','#e91e63')"></span>
+<span style="background:#9c27b0" onclick="color('hijab','#9c27b0')"></span>
+<span style="background:#673ab7" onclick="color('hijab','#673ab7')"></span>
+<span style="background:#3f51b5" onclick="color('hijab','#3f51b5')"></span>
+<span style="background:#2196f3" onclick="color('hijab','#2196f3')"></span>
+<span style="background:#03a9f4" onclick="color('hijab','#03a9f4')"></span>
+<span style="background:#00bcd4" onclick="color('hijab','#00bcd4')"></span>
+<span style="background:#009688" onclick="color('hijab','#009688')"></span>
+<span style="background:#4caf50" onclick="color('hijab','#4caf50')"></span>
+<span style="background:#8bc34a" onclick="color('hijab','#8bc34a')"></span>
+<span style="background:#cddc39" onclick="color('hijab','#cddc39')"></span>
+<span style="background:#ffeb3b" onclick="color('hijab','#ffeb3b')"></span>
+<span style="background:#ffc107" onclick="color('hijab','#ffc107')"></span>
+<span style="background:#ff9800" onclick="color('hijab','#ff9800')"></span>
+<span style="background:#ff5722" onclick="color('hijab','#ff5722')"></span>
+<span style="background:#795548" onclick="color('hijab','#795548')"></span>
+<span style="background:#9e9e9e" onclick="color('hijab','#9e9e9e')"></span>
+<span style="background:#607d8b" onclick="color('hijab','#607d8b')"></span>
+
   </div>
 </div>
 
