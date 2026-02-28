@@ -65,11 +65,38 @@ body {
 <div class="card">
   <b>Kameez Fabric</b><br>
   <input type="file" accept="image/*" onchange="applyPhoto(this,'kameez')">
-  <div class="palette">
-    <span style="background:#f2b6c6" onclick="applyColor('kameez','#f2b6c6')"></span>
-    <span style="background:#e8c07d" onclick="applyColor('kameez','#e8c07d')"></span>
-    <span style="background:#c2d6c1" onclick="applyColor('kameez','#c2d6c1')"></span>
-  </div>
+  <div class<div class="palette">
+
+<!-- COLOR PICKER (ANY COLOR) -->
+<input type="color" 
+  onchange="color('kameez',this.value)"
+  style="width:90%;height:40px;margin:8px 0;">
+
+<!-- MEGA PALETTE -->
+<span style="background:#ffffff" onclick="color('kameez','#ffffff')"></span>
+<span style="background:#000000" onclick="color('kameez','#000000')"></span>
+
+<span style="background:#f44336" onclick="color('kameez','#f44336')"></span>
+<span style="background:#e91e63" onclick="color('kameez','#e91e63')"></span>
+<span style="background:#9c27b0" onclick="color('kameez','#9c27b0')"></span>
+<span style="background:#673ab7" onclick="color('kameez','#673ab7')"></span>
+<span style="background:#3f51b5" onclick="color('kameez','#3f51b5')"></span>
+<span style="background:#2196f3" onclick="color('kameez','#2196f3')"></span>
+<span style="background:#03a9f4" onclick="color('kameez','#03a9f4')"></span>
+<span style="background:#00bcd4" onclick="color('kameez','#00bcd4')"></span>
+<span style="background:#009688" onclick="color('kameez','#009688')"></span>
+<span style="background:#4caf50" onclick="color('kameez','#4caf50')"></span>
+<span style="background:#8bc34a" onclick="color('kameez','#8bc34a')"></span>
+<span style="background:#cddc39" onclick="color('kameez','#cddc39')"></span>
+<span style="background:#ffeb3b" onclick="color('kameez','#ffeb3b')"></span>
+<span style="background:#ffc107" onclick="color('kameez','#ffc107')"></span>
+<span style="background:#ff9800" onclick="color('kameez','#ff9800')"></span>
+<span style="background:#ff5722" onclick="color('kameez','#ff5722')"></span>
+<span style="background:#795548" onclick="color('kameez','#795548')"></span>
+<span style="background:#9e9e9e" onclick="color('kameez','#9e9e9e')"></span>
+<span style="background:#607d8b" onclick="color('kameez','#607d8b')"></span>
+
+</div>
 </div>
 
 <!-- SALWAR -->
