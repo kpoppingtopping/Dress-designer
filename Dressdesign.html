@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Dress Designer</title>
+
+<style>
+body {
+  font-family: sans-serif;
+  background: #f7e9ef;
+  text-align: center;
+  padding: 15px;
+}
+.mannequin {
+  width: 180px;
+  margin: 20px auto;
+}
+.part {
+  background-size: cover;
+  background-position: center;
+}
+.hijab {
+  height: 40px;
+  border-radius: 20px;
+  background: #ddd;
+}
+.kameez {
+  height: 150px;
+  background: #f2b6c6;
+}
+.salwar {
+  height: 80px;
+  background: #fff;
+}
+.card {
+  background: white;
+  padding: 12px;
+  border-radius: 12px;
+  margin: 10px 0;
+}
+.palette span {
+  display: inline-block;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  margin: 5px;
+  border: 1px solid #aaa;
+}
+</style>
+</head>
+
+<body>
+
+<h3>👗 My Dress Designer</h3>
+
+<!-- MANNEQUIN -->
+<div class="mannequin">
+  <div class="part hijab" id="hijab"></div>
+  <div class="part kameez" id="kameez"></div>
+  <div class="part salwar" id="salwar"></div>
+</div>
+
+<!-- KAMEEZ -->
+<div class="card">
+  <b>Kameez Fabric</b><br>
+  <input type="file" accept="image/*" onchange="applyPhoto(this,'kameez')">
+  <div class="palette">
+    <span style="background:#f2b6c6" onclick="applyColor('kameez','#f2b6c6')"></span>
+    <span style="background:#e8c07d" onclick="applyColor('kameez','#e8c07d')"></span>
+    <span style="background:#c2d6c1" onclick="applyColor('kameez','#c2d6c1')"></span>
+  </div>
+</div>
+
+<!-- SALWAR -->
+<div class="card">
+  <b>Salwar</b><br>
+  <input type="file" accept="image/*" onchange="applyPhoto(this,'salwar')">
+  <div class="palette">
+    <span style="background:#ffffff" onclick="applyColor('salwar','#ffffff')"></span>
+    <span style="background:#f5f5dc" onclick="applyColor('salwar','#f5f5dc')"></span>
+    <span style="background:#e0e0e0" onclick="applyColor('salwar','#e0e0e0')"></span>
+  </div>
+</div>
+
+<!-- HIJAB -->
+<div class="card">
+  <b>Hijab</b><br>
+  <input type="file" accept="image/*" onchange="applyPhoto(this,'hijab')">
+  <div class="palette">
+    <span style="background:#f5e1da" onclick="applyColor('hijab','#f5e1da')"></span>
+    <span style="background:#d8cfc4" onclick="applyColor('hijab','#d8cfc4')"></span>
+    <span style="background:#c7b198" onclick="applyColor('hijab','#c7b198')"></span>
+  </div>
+</div>
+
+<script>
+function applyPhoto(input, id){
+  const r = new FileReader();
+  r.onload = e => {
+    document.getElementById(id).style.backgroundImage = `url(${e.target.result})`;
+  };
+  r.readAsDataURL(input.files[0]);
+}
+
+function applyColor(id, color){
+  const el = document.getElementById(id);
+  el.style.backgroundImage = "";
+  el.style.backgroundColor = color;
+}
+</script>
+
+</body>
+</html>
